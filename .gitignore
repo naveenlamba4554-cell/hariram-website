@@ -1,0 +1,7 @@
+# Backups and raw template zip
+*.zip
+extracted_portal/
+
+# OS files
+.DS_Store
+Thumbs.db
